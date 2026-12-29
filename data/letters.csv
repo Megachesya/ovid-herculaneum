@@ -1,0 +1,42 @@
+position,word_no,verse_word,letter_no,verse_letter,printed_word_cil,letter_on_wall,status,already_in_printed_text,note
+1,1,QVEM,1,Q,QVAM,Q,match,yes,
+2,1,QVEM,2,V,QVAM,V,match,yes,
+3,1,QVEM,3,E,QVAM,A,different,no,A in both drawings; Ovid has E
+4,1,QVEM,4,M,QVAM,M,match,yes,
+5,2,NEQVE,1,N,MITAVIS,N,match,no,printed as M
+6,2,NEQVE,2,E,MITAVIS,E,match,no,II; printed as I T (bar in the CIL drawing only)
+7,2,NEQVE,3,Q,MITAVIS,Q,match,no,printed as A
+8,2,NEQVE,4,V,MITAVIS,V,match,no,printed as V of VIS
+9,2,NEQVE,5,E,MITAVIS,E,match,no,"II in the CIL drawing, printed as I S; damaged in 2016"
+10,3,PASTORES,1,P,PASTORES,P,match,yes,2016 drawing shows only part of the word
+11,3,PASTORES,2,A,PASTORES,A,match,yes,
+12,3,PASTORES,3,S,PASTORES,S,match,yes,
+13,3,PASTORES,4,T,PASTORES,T,match,yes,
+14,3,PASTORES,5,O,PASTORES,O,match,yes,
+15,3,PASTORES,6,R,PASTORES,R,match,yes,
+16,3,PASTORES,7,E,PASTORES,E,match,yes,
+17,3,PASTORES,8,S,PASTORES,S,match,yes,
+18,4,NEQVE,1,N,ATEQVE,AT,different,no,"both drawings show A and T, not N"
+19,4,NEQVE,2,E,ATEQVE,E,match,yes,
+20,4,NEQVE,3,Q,ATEQVE,Q,match,yes,
+21,4,NEQVE,4,V,ATEQVE,V,match,yes,
+22,4,NEQVE,5,E,ATEQVE,E,match,yes,
+23,5,PASTAE,1,P,CASTE,C/P/T,unclear,no,printed as C; resembles the P of PASTORES
+24,5,PASTAE,2,A,CASTE,A,match,yes,
+25,5,PASTAE,3,S,CASTE,S,match,yes,
+26,5,PASTAE,4,T,CASTE,T,match,yes,
+27,5,PASTAE,5,A,CASTE,,different,no,A of the diphthong not written (E for AE)
+28,5,PASTAE,6,E,CASTE,E,match,yes,II
+29,6,MONTE,1,M,MONIT ER,M,match,yes,
+30,6,MONTE,2,O,MONIT ER,O,match,yes,
+31,6,MONTE,3,N,MONIT ER,N,match,yes,followed by one extra upright (printed I)
+32,6,MONTE,4,T,MONIT ER,T,match,yes,
+33,6,MONTE,5,E,MONIT ER,E,match,yes,II; a further curved stroke before it in the CIL drawing
+34,7,CAPELLAE,1,C,GA PVGILES,C,match,no,printed as G of ERGA
+35,7,CAPELLAE,2,A,GA PVGILES,A,match,yes,
+36,7,CAPELLAE,3,P,GA PVGILES,P,match,yes,printed as P of PUGILES
+37,7,CAPELLAE,4,E,GA PVGILES,,unclear,no,"strokes beside a crack, not assigned"
+38,7,CAPELLAE,5,L,GA PVGILES,,unclear,no,"strokes beside a crack, not assigned"
+39,7,CAPELLAE,6,L,GA PVGILES,,unclear,no,"strokes beside a crack, not assigned"
+40,7,CAPELLAE,7,A,GA PVGILES,,unclear,no,"strokes beside a crack, not assigned"
+41,7,CAPELLAE,8,E,GA PVGILES,,unclear,no,"strokes beside a crack, not assigned"

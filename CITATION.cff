@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it as below."
+title: "A line of Ovid on the ramp at Herculaneum? CIL IV 10695: data and code"
+type: dataset
+authors:
+  - name: "Megachesya"
+    affiliation: "Independent researcher"
+version: "1.0"
+date-released: 2026-12-29
+repository-code: "https://github.com/Megachesya/ovid-herculaneum"
+license: CC-BY-SA-4.0
+keywords:
+  - "Latin epigraphy"
+  - "graffiti"
+  - "Herculaneum"
+  - "Ovid"
+  - "Metamorphoses"
+  - "CIL IV"
+abstract: "Data, programs and documentation. Prepared with Claude (Anthropic); the author named above set the task and is responsible for publication. Licences of single parts: LICENSE.md."

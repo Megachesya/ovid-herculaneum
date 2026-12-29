@@ -1,0 +1,41 @@
+rank,similarity,letters,edcs_id,publication,text,verse_file,verse_line
+1,1.000,36,EDCS-26000388,"CIL 04, 04832 = CLE +02292 = Epigraphica-1940-175 = GraffPomp 00689 = Wachter-2019, 01439",[A]rma virumque cano Troia(e) qui primus ab oris,vergil/aen1.txt,"Arma virumque cano, Troiae qui primus ab oris"
+2,0.973,37,EDCS-26400197,"CIL 04, 03303 = CIL 04, 05012 = CLE +01785 = CLE +02292 = Epigraphica-1940-176 = GraffPomp 01017 = Wachter-2019, 01443",Certe hinc Romanos olim / volventibus ann{e}is,vergil/aen1.txt,"Certe hinc Romanos olim, volventibus annis,"
+3,0.971,35,EDCS-29300285,"CIL 04, 02310k (p 216) = CLE +01785 = Epigraphica-1940-178 = GraffPomp 00539 = Wachter-2019, 01454",Tu dea tu pr(a)ese(ns) nostro(s) succurre labor<i=E>,vergil/aen9.txt,"'tu, dea, tu praesens nostro succurre labori,"
+4,0.941,34,EDCS-28800566,"CIL 04, 01982 (p 214) = CLE +01785 = CLE +02292 = Epigraphica-1940-174 = GraffPomp 00587 = Wachter-2019, 01437",Carminibus / Circe socios / mutavit / Olyxis,phi0690.phi001.perseus-lat2.xml,carminibus Circe socios mutavit Ulixi;
+5,0.783,46,EDCS-80400081,"CIL 04, 11028",I II II IIII V VI VII VIII // IX X XI XII XIII XIIII XV XVI // ALORC,horace/ep.txt,I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII
+6,0.702,57,EDCS-24600463,"CIL 04, 08630b = Epigraphica-1940-176 = GraffPomp 00195 = Wachter-2019, 01442",Nec prius / absistit qua[m] / septe(m) ingentia / victor corpora / funda(t) hum(i),vergil/aen1.txt,"nec prius absistit, quam septem ingentia victor"
+7,0.695,59,EDCS-28800415,"CIL 04, 01841 (p 212) = CLE +01785 = Epigraphica-1940-177 = GraffPomp 00724 = Wachter-2019, 01448",Quisquis es amissos hin[c iam ob]/liviscere Graios / scribit Narciss(us) / ER,vergil/aen2.txt,"'quisquis es, amissos hinc iam obliuiscere Graios"
+8,0.667,35,EDCS-23001053,"CIL 04, 10176b",IIIIIIIIIIIII / XIIII / XXII / XIIX / XIIII / XIII,horace/ep.txt,I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII
+9,0.630,46,EDCS-23101431,"CIL 04, 10695",Quam mita vis pastores ateque caste monit erga pugiles,ovid/ovid.met3.txt,quem neque pastores neque pastae monte capellae
+10,0.619,36,EDCS-23000981,"CIL 04, 10115a",IIIIIII / IIIIIIIIIIII /XIIIII X[3] / XX / IIIIIIII //,horace/ep.txt,I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII
+11,0.605,38,EDCS-24800055,"CIL 04, 08832 = GraffPomp 00222 = Wachter-2019, 00856",Qui meminit vitae scit quo<t=D> morti s[it habendum],ovid/ovid.met12.txt,quid geminae vires et quod fortissima rerum
+12,0.578,45,EDCS-28700599,"CIL 04, 00788b",MI VII IV VII VIII / X V X VII VI XI V / VII III VII VI IX IIX VIIM,horace/ep.txt,I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII
+13,0.571,37,EDCS-23000771,"CIL 04, 09991a",IIII IIIIIIIII IIIII III IIII III IIII IIIII,horace/ep.txt,I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII
+14,0.571,34,EDCS-24501495,"CIL 04, 08085",IIIIIIIIIIIIII IIIIIIIII / VIIIIS X / III P,horace/ep.txt,I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII
+15,0.571,41,EDCS-24501691,"CIL 04, 08234",IIIIIIIIIIIIIIIIIIIIIIIIIIIIIII IIIIIIIIII,horace/ep.txt,I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII
+16,0.571,40,EDCS-24501694,"CIL 04, 08237",IIIIIIIIIIIIIIIIIIIIIIIIII IIIIIIIIIIIIII,horace/ep.txt,I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII
+17,0.571,35,EDCS-24600113,"CIL 04, 08355",IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII,horace/ep.txt,I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII
+18,0.571,40,EDCS-24800056,"CIL 04, 08833",IIIIIIIIII IIIIIIIIII IIIIIIIIII IIIIIIIIII,horace/ep.txt,I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII
+19,0.558,43,EDCS-26400522,"CIL 04, 05323",IIIIIIIIII IIIIIIIIII IIIIIIIIII / X X X IIIIIIIIII,horace/ep.txt,I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII
+20,0.558,43,EDCS-27400083,"CIL 04, 06689",II V VI VIIII X XI XII XII / XIII XIII XIIII XX XXI XXIIII,horace/ep.txt,I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII
+21,0.543,35,EDCS-23000821,"CIL 04, 10032b = GraffPomp 00116",Occis{s}us Torius Euma pos[t] mortem nep(otis),statius/theb11.txt,demissus curru laeuae post praemia sortis
+22,0.540,50,EDCS-24800088,"CIL 04, 08859b",XI / IIIIII LI / VIII / XXXXVIIIIIIIIIIIIII XVIIIIIIIIIIIIIII,horace/ep.txt,I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII
+23,0.537,37,EDCS-24800054,"CIL 04, 08831 = CLE +02292 = Epigraphica-1940-175 = GraffPomp 00221",Arma virumque / qui p(rimus) / [viru]mq(ue) vir(umque),phi0959.phi006.perseus-lat2.xml,matrumque nuruumque animae iuvenumque senumque:
+24,0.537,41,EDCS-27400169,"CIL 04, 06779 = Wachter-2019, 00065",Saturni / Solis / Lunae / Martis / [[Mercuri]] / Iovis / Veneris,manilius1.txt,"[Saturni, Iovis et Martis Solisque, sub illis"
+25,0.533,45,EDCS-24501629,"CIL 04, 08199",IIIIIIIIIIII / IIIIIIIIIIIIIII / IIIIIIIIIIIIII / IIII,horace/ep.txt,I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII
+26,0.529,34,EDCS-25401618,"CIL 04, 03701",Vettium Feli[cem] / aed(ilem) o(ro) v(os) f(aciatis),martial/mart2.txt,"quem tua felicem, Zoile, cena facit."
+27,0.526,38,EDCS-28700202,"CIL 04, 01121 (p 204) = GraffPomp 00181",Omnibus Po(m)peianis f[eliciter(?)] / et ego qui lego [,stoa0089.stoa008.perseus-lat2.xml,omnibus in pelago velis haerere favillas.
+28,0.525,34,EDCS-24700704,"CIL 04, 08736",Severus Severus Iulius Sever[u(s)] Sever(us),sen/sen.phaedra.txt,"exsequor uindex seuerus, incidi in uerum scelus."
+29,0.514,36,EDCS-23001154,"CIL 04, 10247 = Wachter-2019, 01137",Habitus Secundo et s[u]is / amabiliter salutem,statius/achilleid1.txt,"Euboicum scandens Aulis mare, litora multum"
+30,0.514,37,EDCS-28900186,"CIL 04, 02048 (p 215) = GraffPomp 00591 = Gymnasium-2014-102 = Lucrum p 144 = AAHung-2019-646,5 = Wachter-2019, 01116",Secundus pedicav(i)<t=D> / pueros / luc(u)lentis(sime),phi0119.phi020.perseus-lat2.xml,"sed est huic unus servos violentissimus,"
+31,0.513,35,EDCS-24600451,"CIL 04, 08624b = NSA-1939-266 = Epigraphica-1940-176",Nec Phryg<e=A>s / extabant quid / agit apex de<x=S>ter,ovid/ovid.met12.txt,"nec Phryges exiguo, quid Achaica dextera posset,"
+32,0.513,39,EDCS-26500635,"CIL 04, 05573 = D 08591",Idibus Ian(uariis) / de Asiniano Racemat() / dol(ium) I,silius/silius6.txt,"aedibus in paruis, magni monumenta triumphi,"
+33,0.513,39,EDCS-28000426,"CIL 04, 00494 (p 194)",Marcellum et Celsum aed(iles) / Novici caupo fac(it),statius/silvae4.txt,Marcellum et celso praesignem vertice nosces.
+34,0.511,47,EDCS-28800457,"CIL 04, 01883 (p 213) = CLE +00233 = GraffPomp 00739 = Solin-2017a, p 266 = Wachter-2019, 01097",Nemo est bellus nisi qui amavit mulie[r]em adules(centulus),phi0134.phi006.perseus-lat2.xml,"Non est flagitium, mihi crede, adolescentulum"
+35,0.500,36,EDCS-23000741,"CIL 04, 09958",L(ucium) Valerium [3]arum / d(uovirum) v(irum) b(onum),stoa0238.stoa001.perseus-lat2.xml,"matrum, virorum, parvulorum, virginum;"
+36,0.500,52,EDCS-24300781,"CIL 04, 07787 = Wachter-2019, 00295",L(ucium) Popidium / Secundum aed(ilem) propin(qui) facientes / rogant,sen/sen.hercules.txt,"quis populus aut quae templa, quae gentes rogant?"
+37,0.500,58,EDCS-24600122,"CIL 04, 08362",IIIIIII IIIIIIIII XIIIIIII / X IV XI / IIIIIII XIIIIIII XXXI XXX / IIIIIII,horace/ep.txt,I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII
+38,0.500,34,EDCS-24700769,"CIL 04, 08789a",Samni(s) / qu[a]nt(um) / debes / Felicio(ni) / sa//lutem,ovid/ovid.fasti4.txt,"'pandite mandati memores, Heliconis alumnae,"
+39,0.500,42,EDCS-25401317,"CIL 04, 03403 (p 1353) = Wachter-2019, 00232",Helvium Sabinum / aed(ilem) Parthope rog(at) cum Rufino,phi0134.phi002.perseus-lat2.xml,"Eius abitu, celem tam insperatum gaudium,"
+40,0.500,38,EDCS-25401442,"CIL 04, 03528",A(ulum) Vesonium / IIvir(um) o(ro) v(os) f(aciatis) ovia,stoa0045.stoa011.perseus-lat2.xml,"Paulinum Ausoniumque, viros, quos sacra Quirini"

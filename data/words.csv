@@ -1,0 +1,8 @@
+word_no,verse_word,printed_word_cil,proposed_reading,letters_in_place,letters_unclear,letters_different,note
+1,QVEM,QVAM,quam,3,0,1,A clear in both drawings
+2,NEQVE,MITA VIS,neque,5,0,0,all five by rereading; the final E is damaged in 2016
+3,PASTORES,PASTORES,pastores,8,0,0,only word that agrees letter for letter without rereading
+4,NEQVE,ATEQVE,ateque,4,0,1,both drawings show A T
+5,PASTAE,CASTE,?aste,4,1,1,first letter C or P or T; E for AE
+6,MONTE,MONIT E(RGA),mon{i}te,5,0,0,one extra upright; a further curved stroke in the CIL drawing
+7,CAPELLAE,(ER)GA PV(GILES),cap[---],3,5,0,crack; the strokes after CAP are not assigned

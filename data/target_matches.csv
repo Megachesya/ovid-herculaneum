@@ -1,0 +1,19 @@
+text,measure,rank,similarity,verse_file,verse_line
+printed text (CIL/AGP),plain,1,0.630,ovid/ovid.met3.txt,quem neque pastores neque pastae monte capellae
+printed text (CIL/AGP),plain,2,0.478,stoa0261.stoa001.perseus-lat1.xml,"quisquis vester erat; nullus non terga foratus,"
+printed text (CIL/AGP),plain,3,0.457,ovid/ovid.met15.txt,Quaeritur interea qui tantae pondera molis
+printed text (CIL/AGP),cursive,1,0.755,ovid/ovid.met3.txt,quem neque pastores neque pastae monte capellae
+printed text (CIL/AGP),cursive,2,0.592,ovid/ovid.met15.txt,Quaeritur interea qui tantae pondera molis
+printed text (CIL/AGP),cursive,3,0.592,prop2.txt,iam negat Euphrates equitem post terga tueri
+printed text without PASTORES,plain,1,0.474,horace/carm3.txt,quam si quicquid arat inpiger Apulus
+printed text without PASTORES,plain,2,0.474,phi0893.phi001.perseus-lat2.xml,quam si quidquid arat inpiger Apulus
+printed text without PASTORES,plain,3,0.462,ovid/ovid.met3.txt,quem neque pastores neque pastae monte capellae
+printed text without PASTORES,cursive,1,0.635,ovid/ovid.met3.txt,quem neque pastores neque pastae monte capellae
+printed text without PASTORES,cursive,2,0.605,horace/carm3.txt,O quamuis neque te munera nec preces
+printed text without PASTORES,cursive,3,0.592,appverg.aetna.txt,Illinc devictae verterunt terga ruinae
+"our reading, first 39 letters",plain,1,0.923,ovid/ovid.met3.txt,quem neque pastores neque pastae monte capellae
+"our reading, first 39 letters",plain,2,0.513,vergil/aen1.txt,"Albanique patres, atque altae moenia Romae."
+"our reading, first 39 letters",plain,3,0.500,horace/serm2.txt,"quem neque pauperies neque mors neque vincula terrent,"
+"our reading, first 39 letters",cursive,1,0.949,ovid/ovid.met3.txt,quem neque pastores neque pastae monte capellae
+"our reading, first 39 letters",cursive,2,0.647,horace/serm2.txt,"quem neque pauperies neque mors neque vincula terrent,"
+"our reading, first 39 letters",cursive,3,0.615,vergil/aen1.txt,"Albanique patres, atque altae moenia Romae."

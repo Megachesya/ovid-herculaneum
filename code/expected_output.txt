@@ -1,0 +1,49 @@
+EDCS.json: OK
+latin_library at 76229acaf02efd1964ac32009408a90b6f279758
+perseus at 64c1f4f9bd0e152c178c4bb5903b9f7a2beae3c9
+distinct verse lines: Latin Library 137113, added by Perseus 75474, total 212587
+printed text (CIL/AGP)           plain    1 0.630 ovid/ovid.met3.txt: quem neque pastores neque pastae monte capellae
+printed text (CIL/AGP)           plain    2 0.478 stoa0261.stoa001.perseus-lat1.xml: quisquis vester erat; nullus non terga foratus,
+printed text (CIL/AGP)           plain    3 0.457 ovid/ovid.met15.txt: Quaeritur interea qui tantae pondera molis
+printed text (CIL/AGP)           cursive  1 0.755 ovid/ovid.met3.txt: quem neque pastores neque pastae monte capellae
+printed text (CIL/AGP)           cursive  2 0.592 ovid/ovid.met15.txt: Quaeritur interea qui tantae pondera molis
+printed text (CIL/AGP)           cursive  3 0.592 prop2.txt: iam negat Euphrates equitem post terga tueri
+printed text without PASTORES    plain    1 0.474 horace/carm3.txt: quam si quicquid arat inpiger Apulus
+printed text without PASTORES    plain    2 0.474 phi0893.phi001.perseus-lat2.xml: quam si quidquid arat inpiger Apulus
+printed text without PASTORES    plain    3 0.462 ovid/ovid.met3.txt: quem neque pastores neque pastae monte capellae
+printed text without PASTORES    cursive  1 0.635 ovid/ovid.met3.txt: quem neque pastores neque pastae monte capellae
+printed text without PASTORES    cursive  2 0.605 horace/carm3.txt: O quamuis neque te munera nec preces
+printed text without PASTORES    cursive  3 0.592 appverg.aetna.txt: Illinc devictae verterunt terga ruinae
+our reading, first 39 letters    plain    1 0.923 ovid/ovid.met3.txt: quem neque pastores neque pastae monte capellae
+our reading, first 39 letters    plain    2 0.513 vergil/aen1.txt: Albanique patres, atque altae moenia Romae.
+our reading, first 39 letters    plain    3 0.500 horace/serm2.txt: quem neque pauperies neque mors neque vincula terrent,
+our reading, first 39 letters    cursive  1 0.949 ovid/ovid.met3.txt: quem neque pastores neque pastae monte capellae
+our reading, first 39 letters    cursive  2 0.647 horace/serm2.txt: quem neque pauperies neque mors neque vincula terrent,
+our reading, first 39 letters    cursive  3 0.615 vergil/aen1.txt: Albanique patres, atque altae moenia Romae.
+  200 texts compared
+  400 texts compared
+  600 texts compared
+  800 texts compared
+  1000 texts compared
+
+CIL IV 10695, printed text: plain 0.630 (Latin Library alone 0.630), cursive 0.755
+scratched or unclassified: n=361; plain median 0.429 max 0.605, at or above 10695: 0; cursive median 0.576 max 0.684, at or above: 0
+painted notices: n=635; plain median 0.425 max 0.513, at or above 10695: 0; cursive median 0.571 max 0.660, at or above: 0
+numerals (set aside): n=72; plain median 0.412 max 0.783, at or above 10695: 1; cursive median 0.557 max 0.837, at or above: 1
+CIL IV texts of 34-60 letters: 1569
+ 1 1.000 CIL 04, 04832 = CLE +02292 = | [A]rma virumque cano Troia(e) qui primus ab oris     | Arma virumque cano, Troiae qui primus ab oris
+ 2 0.973 CIL 04, 03303 = CIL 04, 0501 | Certe hinc Romanos olim / volventibus ann{e}is       | Certe hinc Romanos olim, volventibus annis,
+ 3 0.971 CIL 04, 02310k (p 216) = CLE | Tu dea tu pr(a)ese(ns) nostro(s) succurre labor<i=E> | 'tu, dea, tu praesens nostro succurre labori,
+ 4 0.941 CIL 04, 01982 (p 214) = CLE  | Carminibus / Circe socios / mutavit / Olyxis         | carminibus Circe socios mutavit Ulixi;
+ 5 0.783 CIL 04, 11028                | I II II IIII V VI VII VIII // IX X XI XII XIII XIIII | I II III IV V VI VII VIII IX X XI XII XIII XIV XV XV
+ 6 0.702 CIL 04, 08630b = Epigraphica | Nec prius / absistit qua[m] / septe(m) ingentia / vi | nec prius absistit, quam septem ingentia victor
+ 7 0.695 CIL 04, 01841 (p 212) = CLE  | Quisquis es amissos hin[c iam ob]/liviscere Graios / | 'quisquis es, amissos hinc iam obliuiscere Graios
+ 8 0.667 CIL 04, 10176b               | IIIIIIIIIIIII / XIIII / XXII / XIIX / XIIII / XIII   | I II III IV V VI VII VIII IX X XI XII XIII XIV XV XV
+ 9 0.630 CIL 04, 10695                | Quam mita vis pastores ateque caste monit erga pugil | quem neque pastores neque pastae monte capellae
+10 0.619 CIL 04, 10115a               | IIIIIII / IIIIIIIIIIII /XIIIII X[3] / XX / IIIIIIII  | I II III IV V VI VII VIII IX X XI XII XIII XIV XV XV
+11 0.605 CIL 04, 08832 = GraffPomp 00 | Qui meminit vitae scit quo<t=D> morti s[it habendum] | quid geminae vires et quod fortissima rerum
+12 0.578 CIL 04, 00788b               | MI VII IV VII VIII / X V X VII VI XI V / VII III VII | I II III IV V VI VII VIII IX X XI XII XIII XIV XV XV
+printed text: 0.630
+words in random order: n=1000, median 0.457, 99% 0.500, max 0.543, at or above the printed text: 0
+letters in random order: n=1000, median 0.391, 99% 0.435, max 0.478, at or above the printed text: 0
+DONE: compare with expected_output.txt
